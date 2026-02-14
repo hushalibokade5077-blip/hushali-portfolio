@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hushali Bokade | IT Engineer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background: #0f172a;
+            padding: 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #22d3ee;
+        }
+
+        section {
+            padding: 100px 20px;
+            min-height: 100vh;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .glow {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #38bdf8; }
+            to { text-shadow: 0 0 25px #22d3ee; }
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: linear-gradient(90deg, #22d3ee, #38bdf8);
+            border: none;
+            border-radius: 30px;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            background: #0f172a;
+            padding: 15px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Hushali Bokade | Information Technology</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h1 class="glow">Hello, I'm Hushali 👩‍💻</h1>
+    <p>A Passionate Information Technology Student building modern Web & AI solutions.</p>
+    <button class="btn">Download Resume</button>
+</section>
+
+<section id="projects">
+    <h1>My Projects 🚀</h1>
+
+    <div class="card">
+        <h3>Smart Translator Web App</h3>
+        <p>Multi-language AI based translator with voice & auto detect feature.</p>
+    </div>
+
+    <div class="card">
+        <h3>AI Resume Screening System</h3>
+        <p>Python based intelligent resume filtering system.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h1>My Skills 💻</h1>
+    <p>HTML | CSS | JavaScript</p>
+    <p>Python | AI Basics</p>
+    <p>Problem Solving | Web Development</p>
+</section>
+
+<section id="contact">
+    <h1>Contact Me 📩</h1>
+    <p>Email: hushali@example.com</p>
+    <p>GitHub: github.com/hushali</p>
+    <button class="btn">Hire Me</button>
+</section>
+
+<footer>
+    © 2026 Hushali Bokade | All Rights Reserved
+</footer>
+
+</body>
+</html>
